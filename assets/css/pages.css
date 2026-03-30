@@ -1,0 +1,257 @@
+/*-----------------------------------*\
+  #pages.css — Estilos para páginas internas
+\*-----------------------------------*/
+
+/* PAGE HERO */
+.page-hero {
+  background: linear-gradient(135deg, var(--rich-black), hsl(220, 20%, 18%));
+  color: var(--white);
+  text-align: center;
+  padding: 120px 15px 80px;
+}
+
+.page-hero-subtitle {
+  color: var(--primary);
+  font-weight: var(--fw-600);
+  font-size: var(--fs-4);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-block-end: 10px;
+}
+
+.page-hero-title {
+  color: var(--white);
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  max-width: 20ch;
+  margin-inline: auto;
+  margin-block-end: 15px;
+}
+
+.page-hero-text {
+  color: hsla(0, 0%, 100%, 0.7);
+  font-size: 1.8rem;
+  max-width: 55ch;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+/* PAGE CONTENT */
+.page-content {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.page-grid {
+  display: grid;
+  gap: 40px;
+}
+
+.page-section-title {
+  margin-block-end: 25px;
+  font-size: clamp(2.2rem, 3vw, 3.2rem);
+}
+
+/* SERVICE FEATURES LIST */
+.service-features {
+  list-style: none;
+  display: grid;
+  gap: 20px;
+}
+
+.service-features li {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.service-features li ion-icon {
+  color: var(--primary);
+  font-size: 2.4rem;
+  min-width: 24px;
+  margin-top: 2px;
+}
+
+.service-features li h3 {
+  margin-block-end: 5px;
+}
+
+.service-features li p {
+  color: var(--sonic-silver);
+  line-height: 1.6;
+}
+
+/* PRICING CARD */
+.pricing-card {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: var(--white);
+  padding: 40px 30px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-3);
+}
+
+.pricing-card h3 {
+  color: hsla(0, 0%, 100%, 0.8);
+  margin-block-end: 10px;
+}
+
+.pricing-amount {
+  font-size: 3.6rem;
+  font-weight: var(--fw-800);
+  margin-block-end: 15px;
+}
+
+.pricing-note {
+  font-size: 1.4rem;
+  color: hsla(0, 0%, 100%, 0.7);
+  margin-block-end: 25px;
+  line-height: 1.6;
+}
+
+.pricing-btn {
+  --bg-color: var(--white);
+  color: var(--primary) !important;
+  font-weight: var(--fw-700);
+  width: 100%;
+}
+
+.pricing-btn:hover {
+  --bg-color: var(--isabelline);
+  transform: translateY(-2px);
+}
+
+/* INFO CARD */
+.info-card {
+  background-color: var(--isabelline);
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  margin-top: 20px;
+}
+
+.info-card h3 {
+  margin-block-end: 15px;
+}
+
+.info-card ul {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.info-card li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--sonic-silver);
+}
+
+.info-card li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: var(--fw-700);
+}
+
+/* INFO SECTIONS (Informacion page) */
+.info-section {
+  margin-block-end: 50px;
+}
+
+.info-section > p {
+  font-size: 1.7rem;
+  line-height: 1.8;
+  color: var(--sonic-silver);
+  max-width: 70ch;
+}
+
+/* SERVICES GRID */
+.services-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.service-card {
+  display: block;
+  background-color: var(--isabelline);
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  transition: var(--transition-2);
+  text-decoration: none;
+  color: inherit;
+}
+
+.service-card:hover {
+  background-color: var(--primary);
+  color: var(--white);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-3);
+}
+
+.service-card:hover p {
+  color: hsla(0, 0%, 100%, 0.8);
+}
+
+.service-card:hover ion-icon {
+  color: var(--white);
+}
+
+.service-card ion-icon {
+  font-size: 3rem;
+  color: var(--primary);
+  margin-block-end: 15px;
+  transition: var(--transition-1);
+}
+
+.service-card h3 {
+  margin-block-end: 8px;
+}
+
+.service-card p {
+  color: var(--sonic-silver);
+  font-size: 1.4rem;
+  line-height: 1.6;
+  transition: var(--transition-1);
+}
+
+/* CTA SECTION */
+.cta-section {
+  text-align: center;
+  background: var(--isabelline);
+  padding: 50px 30px;
+  border-radius: var(--radius-xl);
+}
+
+.cta-section p {
+  margin-inline: auto;
+  margin-block-end: 25px;
+}
+
+.cta-section .btn {
+  margin-inline: auto;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+  .page-grid {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-hero {
+    padding: 140px 15px 100px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .page-grid {
+    gap: 60px;
+  }
+}
